@@ -1,2 +1,3 @@
+- [How to Use?](https://github.com/mebjas/CSRF-Protector-PHP/wiki/How-to-use)
 - [OWASP wiki](https://www.owasp.org/index.php/CSRFProtector_Project)
 - [mod_csrfprotector project](https://github.com/mebjas/CSRF-Protector-PHP/wiki/github.com/mebjas/mod_csrfprotector)
