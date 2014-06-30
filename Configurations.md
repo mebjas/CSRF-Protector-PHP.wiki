@@ -1,0 +1,1 @@
+Configuration for the php library is stored in a config.php file and the configurations are stored as php array, which is directly retrieved by the library. Config file resides in `/libs/` directory. 
