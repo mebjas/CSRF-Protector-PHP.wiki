@@ -1,0 +1,1 @@
+In **CSRFP**, logs are added to log files in directory specified in config file.
