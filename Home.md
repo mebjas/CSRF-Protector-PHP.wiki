@@ -24,4 +24,7 @@ for which url patterns are allowed as per configuration
 - **IMPORTANT** [setting up CSRFP - php library](https://github.com/mebjas/CSRF-Protector-PHP/wiki/Setting-up-CSRF-Protector-PHP-in-your-web-application)
 - [How to use?](https://github.com/mebjas/CSRF-Protector-PHP/wiki/How-to-use)
 - [Changing CSRFP configuration and behavior](https://github.com/mebjas/CSRF-Protector-PHP/wiki/Configurations)
+- [Library Documentation](https://github.com/mebjas/CSRF-Protector-PHP/wiki/Documentation---CSRF-Protector-php-library)
+- [Setting rules for GET request validation](https://github.com/mebjas/CSRF-Protector-PHP/wiki/verifyGetFor-rules)
 - [CSRF token](https://github.com/mebjas/CSRF-Protector-PHP/wiki/csrfp_token---pseudo-random-code-for-validation)
+- [Overriding logging function](https://github.com/mebjas/CSRF-Protector-PHP/wiki/Overriding-logging-function)
