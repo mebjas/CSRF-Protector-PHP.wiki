@@ -1,1 +1,1 @@
-wiki still under development. Please suggest edit to minhaz@owasp.org :)
+wiki still under development. Please suggest edits to minhaz@owasp.org :)
