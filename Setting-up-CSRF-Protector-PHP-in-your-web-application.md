@@ -23,4 +23,4 @@ Note: in the config file at: csrfp\libs\config.php, you need to modify 'jsUrl' b
 You must read [Configurations](https://github.com/mebjas/CSRF-Protector-PHP/wiki/Configurations) to understand different parameters in `config file` and make changes according to your needs.
 
 ### Task 5 Include the library in your files and run
-We'd recommend you include this library in every file, of your application to make your server, secure against CSRF attacks. See [How to use](https://github.com/mebjas/CSRF-Protector-PHP/wiki/How-to-use) 
+We'd recommend you include this library in every file, of your application to make your server, secure against CSRF attacks. See [How to use](https://github.com/mebjas/CSRF-Protector-PHP/wiki/How-to-use) to learn more about implementing CSRFP in your web app!
