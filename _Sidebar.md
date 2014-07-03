@@ -1,4 +1,6 @@
 - [Setting up CSRFP - php library](https://github.com/mebjas/CSRF-Protector-PHP/wiki/Setting-up-CSRF-Protector-PHP-in-your-web-application)
 - [How to Use?](https://github.com/mebjas/CSRF-Protector-PHP/wiki/How-to-use)
+- [Configurations](https://github.com/mebjas/CSRF-Protector-PHP/wiki/Configurations)
+- [Documentation](https://github.com/mebjas/CSRF-Protector-PHP/wiki/Documentation---CSRF-Protector-php-library)
 - [OWASP wiki](https://www.owasp.org/index.php/CSRFProtector_Project)
 - [mod_csrfprotector project](https://github.com/mebjas/CSRF-Protector-PHP/wiki/github.com/mebjas/mod_csrfprotector)
