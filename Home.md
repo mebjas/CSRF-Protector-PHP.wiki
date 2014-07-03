@@ -21,6 +21,7 @@ for which url patterns are allowed as per configuration
 - Static urls (if allowed by [configuration](https://github.com/mebjas/CSRF-Protector-PHP/wiki/Configurations) rules)
 
 **Here is list of our resources you my need to deploy/integrate csrfp in your web application**
+- **IMP** [setting up CSRFP - php library](https://github.com/mebjas/CSRF-Protector-PHP/wiki/Setting-up-CSRF-Protector-PHP-in-your-web-application)
 - [How to use?](https://github.com/mebjas/CSRF-Protector-PHP/wiki/How-to-use)
 - [Changing CSRFP configuration and behavior](https://github.com/mebjas/CSRF-Protector-PHP/wiki/Configurations)
 - [CSRF token](https://github.com/mebjas/CSRF-Protector-PHP/wiki/csrfp_token---pseudo-random-code-for-validation)
