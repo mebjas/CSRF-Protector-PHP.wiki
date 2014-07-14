@@ -1,0 +1,1 @@
+Js version (as the name suggests) requires browser to have js enabled for CSRF Protector to work. How ever we support nojs as well, for those who keep js disabled.
