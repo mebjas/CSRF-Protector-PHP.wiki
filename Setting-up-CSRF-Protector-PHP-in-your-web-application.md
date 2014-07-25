@@ -1,6 +1,8 @@
 ### Task 1: Download the library from 
-1. [Master Code](https://github.com/mebjas/CSRF-Protector-PHP/releases/download/v1.0.0/csrfp.-php-library.zip)
+1. [Master Version](https://github.com/mebjas/CSRF-Protector-PHP/releases/download/v1.0.0/csrfp.-php-library.zip)
 2. [NoJs supported version](https://github.com/mebjas/CSRF-Protector-PHP/releases/download/v1.0.0/csrfp-php-library-nojs.zip)
+
+[Which one to use?](https://github.com/mebjas/CSRF-Protector-PHP/wiki/js-version-versus-nojs-version)
 
 ### Task 2: Place the library in appropriate location
 We are assuming that, you have a web application `party mate` (url `http://partymate.com`) which allows user to add parties and add users to parties, so that they are notified about party information. And you download the library to root directory of the application and extract it. So you application now has a new folder `csrfp`. The directory structure of this folder looks like:
