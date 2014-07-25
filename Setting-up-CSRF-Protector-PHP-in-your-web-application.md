@@ -9,12 +9,14 @@ We are assuming that, you have a web application `party mate` (url `http://party
     |_csrf
       |_csrfpJsFileBase.php
       |_csrfprotector.php
-    |_config.php
+    |_config.sample.php
   |_log
 ```
 ### Task 3: Setup the configuration file
+**Config file** by default is shipped as `csrfp\libs\config.sample.php` which means you need to **rename** it to `config.php` & do following changes!
+
 ```
-Note: in the config file at: csrfp\libs\config.php, you need to modify 'jsUrl' before you
+Note: in the config file, you need to modify 'jsUrl' before you
       can use csrfprotector php library. Its very easy!
 ```
 `jsUrl` is the absolute url of the javascript file, that will be set to client with each HTML output. So in the above case the `jsUrl` paramter in `config.php` file needs to be set to `http://partymate.com/csrfp/js/csrfprotector.js`
