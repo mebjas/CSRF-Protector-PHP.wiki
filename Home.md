@@ -28,3 +28,4 @@ for which url patterns are allowed as per configuration
 - [Setting rules for GET request validation](https://github.com/mebjas/CSRF-Protector-PHP/wiki/verifyGetFor-rules)
 - [CSRF token](https://github.com/mebjas/CSRF-Protector-PHP/wiki/csrfp_token---pseudo-random-code-for-validation)
 - [Overriding logging function](https://github.com/mebjas/CSRF-Protector-PHP/wiki/Overriding-logging-function)
+- [Js version versus NOJS version](https://github.com/mebjas/CSRF-Protector-PHP/wiki/js-version-versus-nojs-version)
