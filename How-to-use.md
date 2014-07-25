@@ -24,7 +24,4 @@ This will cause library to pick up configurations from the [config file](https:/
 
 ### Repeat for each `php` file & you are secure !!!
 
-You can also call `init()` with parameters for different page specific behavior. [Read more on this]()
-```
-Note: Read more link will appear soon
-```
+You can also call `init()` with parameters for different page specific behavior. [Read our documentation on this](https://github.com/mebjas/CSRF-Protector-PHP/wiki/Documentation---CSRF-Protector-php-library)
