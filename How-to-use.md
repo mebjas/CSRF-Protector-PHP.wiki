@@ -2,10 +2,8 @@
 CSRFP can be easily used to create a new web application or integrated with existing one! Here is step by step guide on integrating CSRFP with an existing web application in `php`, similar logic will apply while creating a new one.
 
 ### Step 1 - Download and place the library in appropriate location
-You can download the library latest release [here]()
-```
-Note: Download link will be released soon
-```
+You can download the library's latest release from [here](https://github.com/mebjas/CSRF-Protector-PHP/releases/tag/v1.0.0)
+
 Now let us assume you have downloaded and placed the library in root directory of your web application. We are also assuming that you have an `index.php` file.
 
 ### Step 2 - Include the library at the beginning of the file
