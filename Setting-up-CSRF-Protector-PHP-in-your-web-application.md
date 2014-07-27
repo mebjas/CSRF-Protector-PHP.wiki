@@ -1,6 +1,6 @@
 ### Task 1: Download the library from 
-1. [Master Version](https://github.com/mebjas/CSRF-Protector-PHP/releases/download/v1.0.0/csrfp.-php-library.zip)
-2. [NoJs supported version](https://github.com/mebjas/CSRF-Protector-PHP/releases/download/v1.0.0/csrfp-php-library-nojs.zip)
+1. [Master Version](https://github.com/mebjas/CSRF-Protector-PHP/releases/download/v0.1.0/csrfp.-php-library.zip)
+2. [NoJs supported version](https://github.com/mebjas/CSRF-Protector-PHP/releases/download/v0.1.0/csrfp-php-library-nojs.zip)
 
 [Which one to use?](https://github.com/mebjas/CSRF-Protector-PHP/wiki/js-version-versus-nojs-version)
 
