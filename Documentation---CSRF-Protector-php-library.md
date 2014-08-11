@@ -52,12 +52,12 @@ public static $config
 ```
 
 config file for CSRFProtector @var int Array, length = 6
-Property: #1: failedAuthAction (int) =&gt; action to be taken in case autherisation fails 
-Property: #2: logDirectory (string) =&gt; directory in which log will be saved 
-Property: #3: customErrorMessage (string) =&gt; custom error message to be sent in case of failed authentication 
-Property: #4: jsFile (string) =&gt; location of the CSRFProtector js file 
-Property: #5: tokenLength (int) =&gt; default length of hash 
-Property: #6: disabledJavascriptMessage (string) =&gt; error message if client’s js is disabled
+* Property: #1: failedAuthAction (int) =&gt; action to be taken in case autherisation fails 
+* Property: #2: logDirectory (string) =&gt; directory in which log will be saved 
+* Property: #3: customErrorMessage (string) =&gt; custom error message to be sent in case of failed authentication 
+* Property: #4: jsFile (string) =&gt; location of the CSRFProtector js file 
+* Property: #5: tokenLength (int) =&gt; default length of hash 
+* Property: #6: disabledJavascriptMessage (string) =&gt; error message if client’s js is disabled
 
 # []()Functions
 
@@ -71,109 +71,121 @@ Property: #6: disabledJavascriptMessage (string) =&gt; error message if client�
 
 function to initialise the csrfProtector work flow
 
-##### Parameters
+**Parameters**
 
- $length length of CSRF_AUTH_TOKEN to be generated
+ `$length` length of CSRF_AUTH_TOKEN to be generated
 
- $action int array, for different actions to be taken in case of failed validation
+ `$action` int array, for different actions to be taken in case of failed validation
 
-##### Returns
+**Returns**
 
 void
 
-##### Throws
+**Throws**
 
- configFileNotFoundException when configuration file is not found
+ `configFileNotFoundException` when configuration file is not found
 
 #### []()useCachedVersion
 
- public static function useCachedVersion()
+```php
+public static function useCachedVersion()
+```
 
 function to check weather to use cached version of js file or not
 
-##### Parameters
+**Parameters**
 
 void
 
-##### Returns
+*Returns**
 
-bool -- true if cacheversion can be used -- false otherwise
+`bool` -- true if cacheversion can be used -- false otherwise
 
 #### []()createNewJsCache
 
- public static function createNewJsCache()
+```php
+public static function createNewJsCache()
+```
 
 Function to create new cache version of js
 
-##### Parameters
+**Parameters**
 
 void
 
-##### Returns
+**Returns**
 
 void
 
-##### Throws
+**Throws**
 
- baseJSFileNotFoundExceptio if baseJsFile is not found
+ `baseJSFileNotFoundException` if baseJsFile is not found
 
 #### []()authorisePost
 
- public static function authorisePost()
+```php
+public static function authorisePost()
+```
 
 function to authorise incoming post requests
 
-##### Parameters
+**Parameters**
 
 void
 
-##### Returns
+**Returns**
 
 void
 
-##### Throws
+**Throws**
 
- logDirectoryNotFoundException if log directory is not found
+`logDirectoryNotFoundException` if log directory is not found
 
 #### []()failedValidationAction
 
- private static function failedValidationAction()
+```php
+private static function failedValidationAction()
+```
 
 function to be called in case of failed validation performs logging and take appropriate action
 
-##### Parameters
+**Parameters**
 
 void
 
-##### Returns
+**Returns**
 
 void
 
 #### []()refreshToken
 
- public static function refreshToken()
+```php
+public static function refreshToken()
+```
 
 Function to set auth cookie
 
-##### Parameters
+**Parameters**
 
 void
 
-##### Returns
+**Returns**
 
 void
 
 #### []()generateAuthToken
 
- public static function generateAuthToken()
+```php
+public static function generateAuthToken()
+```
 
 function to generate random hash of length as given in parameter max length = 128
 
-##### Parameters
+**Parameters**
 
 length to hash required, int
 
-##### Returns
+**Returns**
 
 string, token
 
@@ -181,64 +193,72 @@ string, token
 
  
 
- public static function ob_handler( $buffer,
+```php
+public static function ob_handler( $buffer,
 
  $flags )
+```
 
 Rewrites &lt;form&gt; on the fly to add CSRF tokens to them.  This can also inject our JavaScript library.
 
-##### Parameters
+**Parameters**
 
- $buffer output buffer to which all output are stored
+ `$buffer` output buffer to which all output are stored
 
- $flag INT
+ `$flag` INT
 
-##### Return
+**Return**
 
 string, complete output buffer
 
 #### []()logCSRFattack
 
- private static function logCSRFattack()
+```php
+private static function logCSRFattack()
+```
 
-Functio to log CSRF Attack
+Function to log CSRF Attack
 
-##### Parameters
-
-void
-
-##### Retruns
+**Parameters**
 
 void
 
-##### Throws
+**Retruns**
+
+void
+
+**Throws**
 
  logFileWriteError if unable to log an attack
 
 #### []()getCurrentUrl
 
- private static function getCurrentUrl()
+```php
+private static function getCurrentUrl()
+```
 
 Function to return current url of executing page
 
-##### Parameters
+**Parameters**
 
 void
 
-##### Returns
+**Returns**
 
  string current url
 
 #### []()isURLallowed
 
- public static function isURLallowed()
+```php
+public static function isURLallowed()
+```
 
 Function to check if a url mataches for any urls Listed in config file
 
-##### Parameters
+**Parameters**
 
 void
 
-##### Returns
+**Returns**
 
  boolean true is url need no validation, false if validation needed
