@@ -13,7 +13,7 @@ include_once __DIR__ ."/csrfprotector.php";
 class new_class extends csrfprotector 
 {
     public static function logCSRFattack() {
-        /** your code here **/
+        /* your code here */
     }
 };
 ```
