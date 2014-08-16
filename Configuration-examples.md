@@ -24,3 +24,6 @@ return array(
 ``` 
 
 ### Joomla:
+```
+Note: will be added soon!
+```
