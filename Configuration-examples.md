@@ -1,7 +1,7 @@
 CSRF Protector's behavior is controlled by the configuration maintained in `config.php`. Here are few examples of how different configurations can help you achieve your requirement:
 
 ### Wordpress:
-Wordpress has its inbuilt CSRF protection method using nonce, however many plugin developers forget to integrate it leaving a loophole in the system. 
+Wordpress has its inbuilt CSRF protection method using nonce, however many plugin developers forget to integrate it leaving a loophole in the system. OWASP CSRF Protector solves this by automatically attaching nonce with every request and validating it at backend. Place the library `csrfp` in `wp-admin` directory and use following configuration:
 
 ```php
 return array(
@@ -22,3 +22,5 @@ return array(
 );
 
 ``` 
+
+### Joomla:
