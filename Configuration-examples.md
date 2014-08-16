@@ -23,6 +23,9 @@ return array(
 
 ``` 
 
+```
+Note: you might have to recheck the permissions of the log directory as CSRFP tend to write logs by creating a separate log file for each month. The library will throw exception if it's unable to write to logs.
+```
 ### Joomla:
 ```
 Note: will be added soon!
