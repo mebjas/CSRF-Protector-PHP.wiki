@@ -1,4 +1,4 @@
-### Inportant links:
+### Important links:
 1. [Download Master Version](https://github.com/mebjas/CSRF-Protector-PHP/releases/download/v0.1.0/csrfp.-php-library.zip)
 2. [Download noJS version](https://github.com/mebjas/CSRF-Protector-PHP/releases/download/v0.1.0/csrfp-php-library-nojs.zip)
 3. [How to SET UP](https://github.com/mebjas/CSRF-Protector-PHP/wiki/Setting-up-CSRF-Protector-PHP-in-your-web-application)
