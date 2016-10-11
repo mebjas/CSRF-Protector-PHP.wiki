@@ -31,3 +31,4 @@ for which url patterns are allowed as per configuration
 - [CSRF token](https://github.com/mebjas/CSRF-Protector-PHP/wiki/csrfp_token---pseudo-random-code-for-validation)
 - [Overriding logging function](https://github.com/mebjas/CSRF-Protector-PHP/wiki/Overriding-logging-function)
 - [Js version versus NOJS version](https://github.com/mebjas/CSRF-Protector-PHP/wiki/js-version-versus-nojs-version)
+- [What to do if token expires](https://github.com/mebjas/CSRF-Protector-PHP/wiki/what-if-token-expires)
