@@ -1,4 +1,4 @@
-`verifyGetFor` attribute in `config.php` specifies set of patters of urls for which GET requests will also be validated in csrf protector. This attribute is an array of strings, such that each element represent one rule.
+`verifyGetFor` attribute in `config.php` specifies set of patterns of urls for which GET requests will also be validated in csrf protector. This attribute is an array of strings, such that each element represent one rule.
 **Rules may look like:**
 ```
 *://*/*
