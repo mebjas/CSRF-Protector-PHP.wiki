@@ -18,3 +18,4 @@ Different parameters are explained below:
  - `tokenLength`: length of csrfp token, Default `10`
  - `disabledJavascriptMessage`: messaged to be shown if js is disabled (string)
  - `verifyGetFor`: regex rules for those urls for which csrfp validation should be enabled for `GET` requests also. (View [verifyGetFor rules](https://github.com/mebjas/CSRF-Protector-PHP/wiki/verifyGetFor-rules) for more information)
+ - `cookieConfig`: this is an array of three properties `path`, `domain`, `secure` - which lets you set respective properties when the csrf token is set in cookie using `setcookie` method in php. [Learn more at php.net.](http://php.net/manual/en/function.setcookie.php)
