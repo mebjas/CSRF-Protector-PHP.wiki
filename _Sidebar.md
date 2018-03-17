@@ -5,3 +5,4 @@
 - [OWASP wiki](https://www.owasp.org/index.php/CSRFProtector_Project)
 - [mod_csrfprotector project](https://github.com/mebjas/mod_csrfprotector)
 - [Token expiry / workarounds](https://github.com/mebjas/CSRF-Protector-PHP/wiki/what-if-token-expires)
+- [Custom Logger](https://github.com/mebjas/CSRF-Protector-PHP/wiki/Using-custom-logger-class-with-CSRF-Protector)
