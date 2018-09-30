@@ -1,7 +1,7 @@
-## Editing Configurations
+## Editing Configurations & Mandatory requirements before using this library
 **Configuration** for the php library is stored in a config.php file and the configurations are stored as php array, which is directly retrieved by the library. Config file resides in `/libs/` directory.
 
-### Note: 
+### Note: Mandatory requirements before using this library
 When you download the library either directly or via composer, you are required to copy the `sample.config.php` as `config.php` before being able to use the library. Also, in this config file you need to put in the mandatory values as described below;
 ```
 For composer installations: Copy the config.sample.php file into your root folder at config/csrf_config.php
