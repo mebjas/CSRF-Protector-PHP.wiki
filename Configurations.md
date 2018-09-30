@@ -1,10 +1,15 @@
+## Editing Configurations
 **Configuration** for the php library is stored in a config.php file and the configurations are stored as php array, which is directly retrieved by the library. Config file resides in `/libs/` directory.
 
 ### Note: 
 When you download the library either directly or via composer, you are required to copy the `sample.config.php` as `config.php` before being able to use the library. Also, in this config file you need to put in the mandatory values as described below;
+```
+For composer installations: Copy the config.sample.php file into your root folder at config/csrf_config.php
+For non-composer installations: Copy the libs/csrf/config.sample.php file into libs/csrfc/config.php
+Edit config accordingly. See Detailed Information link below.
+```
 
-
-Different parameters are explained below:
+### Different parameters are explained below:
  - `CSRFP_TOKEN`: name of the csrf token as it will appear in `COOKIE`, `SESSION`, `GET` or `POST`
  - `logDirectory`: location of the directory at which log files will be saved **relative** to `config.php` file. This is required for file based logging (default), Not needed, in case you override logging function to implement your logging logic. (View [Overriding logging function](https://github.com/mebjas/CSRF-Protector-PHP/wiki/Overriding-logging-function))
  <br>**Default value:** `../log/`
